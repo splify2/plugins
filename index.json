@@ -1,6 +1,6 @@
 {
-  "expires": "2027-01-07T11:26:31Z",
-  "generated": "2026-12-08T11:26:31Z",
+  "expires": "2027-01-08T12:39:27Z",
+  "generated": "2026-12-09T12:39:27Z",
   "mirrors": [
     "https://splify2.github.io/plugins/",
     "https://cdn.jsdelivr.net/gh/splify2/plugins@gh-pages/"
@@ -16,6 +16,34 @@
       ],
       "type": "plugin",
       "versions": [
+        {
+          "assets": {
+            "all": {
+              "installed": 1125,
+              "path": "awg/2.4.10/awg-2.4.10-all.s2p",
+              "sha256": "42207949d27cd23a183b1bc967eb1848046cff12c78ff09ca29ef1055146f67e",
+              "size": 1088
+            }
+          },
+          "compat": {
+            "steer-api": "^1.0"
+          },
+          "provides": {
+            "kinds": [
+              "awg"
+            ]
+          },
+          "released": "2026-12-09T12:39:27Z",
+          "requires": {
+            "kernel": [
+              "/sys/module/wireguard|/sys/module/amneziawg"
+            ],
+            "system": [
+              "kmod-amneziawg|kmod-wireguard"
+            ]
+          },
+          "version": "2.4.10"
+        },
         {
           "assets": {
             "all": {
@@ -645,6 +673,107 @@
       ],
       "type": "plugin",
       "versions": [
+        {
+          "assets": {
+            "aarch64_cortex-a53": {
+              "installed": 107848,
+              "path": "hysteria2/2.4.10/hysteria2-2.4.10-aarch64_cortex-a53.s2p",
+              "sha256": "0d21c21b60408ed54f6959dd343912d4a771bdce815c3ef16bd1bc1a87a79024",
+              "size": 59704
+            },
+            "aarch64_cortex-a72": {
+              "installed": 106040,
+              "path": "hysteria2/2.4.10/hysteria2-2.4.10-aarch64_cortex-a72.s2p",
+              "sha256": "4c9d510d0721ab1a2a582be3bf1118ffd5a5b50cfa4cbdd2d6b47a395a7c2919",
+              "size": 57421
+            },
+            "aarch64_cortex-a73": {
+              "installed": 106040,
+              "path": "hysteria2/2.4.10/hysteria2-2.4.10-aarch64_cortex-a73.s2p",
+              "sha256": "111047e49bd9e30e19fa70dd6aa1fbaecd7f91f9c7b7ca678781f96e638450d5",
+              "size": 57422
+            },
+            "aarch64_generic": {
+              "installed": 104376,
+              "path": "hysteria2/2.4.10/hysteria2-2.4.10-aarch64_generic.s2p",
+              "sha256": "f4ed10870b0b8ba4020dfc691873ee6c843a12fe312d96e6487457d45ec536cf",
+              "size": 57537
+            },
+            "arm_cortex-a7": {
+              "installed": 110336,
+              "path": "hysteria2/2.4.10/hysteria2-2.4.10-arm_cortex-a7.s2p",
+              "sha256": "f4c633bdf6c21c73169ef22e213d26c9a67d528a0171ba0371c93ba4433c4bbd",
+              "size": 60669
+            },
+            "arm_cortex-a7_neon-vfpv4": {
+              "installed": 110196,
+              "path": "hysteria2/2.4.10/hysteria2-2.4.10-arm_cortex-a7_neon-vfpv4.s2p",
+              "sha256": "29f722d8164c429d3a71c4b6b9e5b0b98792fc1454932d8573fa07e9cd3ec77e",
+              "size": 60833
+            },
+            "arm_cortex-a9": {
+              "installed": 111008,
+              "path": "hysteria2/2.4.10/hysteria2-2.4.10-arm_cortex-a9.s2p",
+              "sha256": "b5139a68848bf2d6b7ffe1ca3f0205d28b5e96627b7eebfe373592bf5c8dfbc1",
+              "size": 60923
+            },
+            "arm_cortex-a9_neon": {
+              "installed": 110904,
+              "path": "hysteria2/2.4.10/hysteria2-2.4.10-arm_cortex-a9_neon.s2p",
+              "sha256": "5baccf08267e354176739c405b35b48394b1f2ec2825ebbc25eb1fb9b2183209",
+              "size": 61087
+            },
+            "arm_cortex-a9_vfpv3-d16": {
+              "installed": 110904,
+              "path": "hysteria2/2.4.10/hysteria2-2.4.10-arm_cortex-a9_vfpv3-d16.s2p",
+              "sha256": "35f0d548b9ca531889dab70a0b19fed17aa619686f2397ace340e9c77b7d55fd",
+              "size": 61085
+            },
+            "mips_24kc": {
+              "installed": 135268,
+              "path": "hysteria2/2.4.10/hysteria2-2.4.10-mips_24kc.s2p",
+              "sha256": "58563afdd2c108d438de1591e76d015e2ab64a1f35e28e9a0889339bb4cd3c2b",
+              "size": 67111
+            },
+            "mipsel_24kc": {
+              "installed": 135204,
+              "path": "hysteria2/2.4.10/hysteria2-2.4.10-mipsel_24kc.s2p",
+              "sha256": "d29aec6863db2c2f49dc68f64fa8acf54e8aed445b3ce2fa8cc4e7e049691521",
+              "size": 66667
+            },
+            "x86_64": {
+              "installed": 106424,
+              "path": "hysteria2/2.4.10/hysteria2-2.4.10-x86_64.s2p",
+              "sha256": "26e6ffe26d4ebbc908d6d1c5c25b1a71124c8663b7df3eebf7a4db46255d95c0",
+              "size": 56745
+            }
+          },
+          "compat": {
+            "steer-api": "^1.1"
+          },
+          "provides": {
+            "commands": [
+              "hysteria2-nodes",
+              "hysteria2-probe"
+            ],
+            "kinds": [
+              "tunnel:hysteria2"
+            ]
+          },
+          "released": "2026-12-09T12:39:27Z",
+          "requires": {
+            "kernel": [
+              "/dev/net/tun"
+            ],
+            "plugins": {
+              "net1": "^1.9.10"
+            },
+            "system": [
+              "kmod-tun"
+            ]
+          },
+          "version": "2.4.10"
+        },
         {
           "assets": {
             "aarch64_cortex-a53": {
@@ -2852,6 +2981,93 @@
         {
           "assets": {
             "aarch64_cortex-a53": {
+              "installed": 379519,
+              "path": "net1/1.9.10/net1-1.9.10-aarch64_cortex-a53.s2p",
+              "sha256": "d3b85bfce8c04f99476b9fa21188402c73c2ab55029d378996f39e49f5310922",
+              "size": 211963
+            },
+            "aarch64_cortex-a72": {
+              "installed": 358959,
+              "path": "net1/1.9.10/net1-1.9.10-aarch64_cortex-a72.s2p",
+              "sha256": "b580ced55471e068f1a355381ccff8440b8fb4d63b2e503f7d277989b1e902e3",
+              "size": 196662
+            },
+            "aarch64_cortex-a73": {
+              "installed": 358959,
+              "path": "net1/1.9.10/net1-1.9.10-aarch64_cortex-a73.s2p",
+              "sha256": "ce16c21c9ef9fdba1953d69e11a5145f9a3f3309081024c3f088187e4751bb8b",
+              "size": 196658
+            },
+            "aarch64_generic": {
+              "installed": 352719,
+              "path": "net1/1.9.10/net1-1.9.10-aarch64_generic.s2p",
+              "sha256": "d5b647802bb8256dc8854020692a137e8b18c291d10d196e7386fea9f6c419a8",
+              "size": 197962
+            },
+            "arm_cortex-a7": {
+              "installed": 362079,
+              "path": "net1/1.9.10/net1-1.9.10-arm_cortex-a7.s2p",
+              "sha256": "4e9619f116a2901ba1a136b6a796ee828660726f44c23736e47f32a7d183379c",
+              "size": 199983
+            },
+            "arm_cortex-a7_neon-vfpv4": {
+              "installed": 361439,
+              "path": "net1/1.9.10/net1-1.9.10-arm_cortex-a7_neon-vfpv4.s2p",
+              "sha256": "946a02072374602e2e5b41ab748fa3677488c4a0b26222661b8f020314be5363",
+              "size": 202366
+            },
+            "arm_cortex-a9": {
+              "installed": 363691,
+              "path": "net1/1.9.10/net1-1.9.10-arm_cortex-a9.s2p",
+              "sha256": "b79b1b7786cee8838a45cbf693ea6c77bb7f3ce73002561084b46c4eae47a8f9",
+              "size": 200158
+            },
+            "arm_cortex-a9_neon": {
+              "installed": 362619,
+              "path": "net1/1.9.10/net1-1.9.10-arm_cortex-a9_neon.s2p",
+              "sha256": "1793173eb28888763af6ec524e1540604b905114298b7a2958754e288864d197",
+              "size": 201544
+            },
+            "arm_cortex-a9_vfpv3-d16": {
+              "installed": 362619,
+              "path": "net1/1.9.10/net1-1.9.10-arm_cortex-a9_vfpv3-d16.s2p",
+              "sha256": "f498997fc86a5ae9c7e696bf93e7e77f78d1e831faf97f216b447310acbf3b7b",
+              "size": 201540
+            },
+            "mips_24kc": {
+              "installed": 455931,
+              "path": "net1/1.9.10/net1-1.9.10-mips_24kc.s2p",
+              "sha256": "e6dadbe45927c6ab713055b41fbd397c92ace1c7d2003599b6ab9d1225f0398f",
+              "size": 227762
+            },
+            "mipsel_24kc": {
+              "installed": 456363,
+              "path": "net1/1.9.10/net1-1.9.10-mipsel_24kc.s2p",
+              "sha256": "f5fd9f91de35a80f0ea091d58d4431668e0fa5c6c556dea715740a2dee9e5c5c",
+              "size": 226954
+            },
+            "x86_64": {
+              "installed": 368015,
+              "path": "net1/1.9.10/net1-1.9.10-x86_64.s2p",
+              "sha256": "6d09e5357d97011bd435617f7ca6e3585ea5aa34a2ed7ad56d81526e527b22a2",
+              "size": 196602
+            }
+          },
+          "compat": {
+            "steer-api": "^1.1",
+            "steer-crypto": "^2.0"
+          },
+          "provides": {
+            "libs": [
+              "libs2p-net.so.1"
+            ]
+          },
+          "released": "2026-12-09T12:39:27Z",
+          "version": "1.9.10"
+        },
+        {
+          "assets": {
+            "aarch64_cortex-a53": {
               "installed": 378142,
               "path": "net1/1.9.9/net1-1.9.9-aarch64_cortex-a53.s2p",
               "sha256": "438e6076b92206bd35669a2511dcb283b03469a4f630b8878a87e75b9813ee23",
@@ -4742,6 +4958,95 @@
       ],
       "type": "plugin",
       "versions": [
+        {
+          "assets": {
+            "aarch64_cortex-a53": {
+              "installed": 104237,
+              "path": "obfs/2.4.10/obfs-2.4.10-aarch64_cortex-a53.s2p",
+              "sha256": "fb747113a2a5b895c039d1b44ca028d63d7a2dd34f5cc21e5e8db09b8b8cc6d6",
+              "size": 63884
+            },
+            "aarch64_cortex-a72": {
+              "installed": 98125,
+              "path": "obfs/2.4.10/obfs-2.4.10-aarch64_cortex-a72.s2p",
+              "sha256": "81248f2ad72f77ed36d5fca0c2572928fa23a4c275198f373d204ff366bba4fc",
+              "size": 59483
+            },
+            "aarch64_cortex-a73": {
+              "installed": 98125,
+              "path": "obfs/2.4.10/obfs-2.4.10-aarch64_cortex-a73.s2p",
+              "sha256": "6542992a35eb31ddc7e6f60f0b66d0a53741ac3776087d6c9a33ea41452c9269",
+              "size": 59485
+            },
+            "aarch64_generic": {
+              "installed": 96765,
+              "path": "obfs/2.4.10/obfs-2.4.10-aarch64_generic.s2p",
+              "sha256": "0468f1ccc5766480d7871c4ef56fef120b463ea915b6b998944d2206970c6d94",
+              "size": 59881
+            },
+            "arm_cortex-a7": {
+              "installed": 97925,
+              "path": "obfs/2.4.10/obfs-2.4.10-arm_cortex-a7.s2p",
+              "sha256": "ba8ca827474623ffbb8559a67b6d2c2ec8bfd359d39ab7b8e442f4e20019b2ce",
+              "size": 57587
+            },
+            "arm_cortex-a7_neon-vfpv4": {
+              "installed": 92801,
+              "path": "obfs/2.4.10/obfs-2.4.10-arm_cortex-a7_neon-vfpv4.s2p",
+              "sha256": "fa80a1a8acfa97b6d28b5d5a463182245b2a8a8c7e32e9aef463bad12036ffc1",
+              "size": 55433
+            },
+            "arm_cortex-a9": {
+              "installed": 98809,
+              "path": "obfs/2.4.10/obfs-2.4.10-arm_cortex-a9.s2p",
+              "sha256": "4b30f3a7673681d04aa26c72cb59b65714ab84434fd9f35e79bf4aa3bfeacbd8",
+              "size": 57978
+            },
+            "arm_cortex-a9_neon": {
+              "installed": 93649,
+              "path": "obfs/2.4.10/obfs-2.4.10-arm_cortex-a9_neon.s2p",
+              "sha256": "c7937c79f7552ec0e7c63dc33c104d2f6a8729bf127e0071785281246c81b85d",
+              "size": 55561
+            },
+            "arm_cortex-a9_vfpv3-d16": {
+              "installed": 93649,
+              "path": "obfs/2.4.10/obfs-2.4.10-arm_cortex-a9_vfpv3-d16.s2p",
+              "sha256": "f2b8f3a932aad520d6af805d1fc89887beff646a8bc7ab13d16beff4d49176ff",
+              "size": 55564
+            },
+            "mips_24kc": {
+              "installed": 130865,
+              "path": "obfs/2.4.10/obfs-2.4.10-mips_24kc.s2p",
+              "sha256": "e594fe91307c01920a5724f8bdd4de69c5a54d87f96df25e23038dd258c57969",
+              "size": 68269
+            },
+            "mipsel_24kc": {
+              "installed": 130753,
+              "path": "obfs/2.4.10/obfs-2.4.10-mipsel_24kc.s2p",
+              "sha256": "e847c22f255087ff3e94a01803f16c5fa42dc292897e3e6ae3d43d46932f7bcf",
+              "size": 67705
+            },
+            "x86_64": {
+              "installed": 87757,
+              "path": "obfs/2.4.10/obfs-2.4.10-x86_64.s2p",
+              "sha256": "08424c612531d77ae2025bd412e40afd5da9d53aede2da65ad26f9faca5f94b6",
+              "size": 52312
+            }
+          },
+          "compat": {
+            "steer-api": "^1.1"
+          },
+          "provides": {
+            "commands": [
+              "obfs-server"
+            ],
+            "kinds": [
+              "interface"
+            ]
+          },
+          "released": "2026-12-09T12:39:27Z",
+          "version": "2.4.10"
+        },
         {
           "assets": {
             "aarch64_cortex-a53": {
@@ -6683,6 +6988,111 @@
       ],
       "type": "plugin",
       "versions": [
+        {
+          "assets": {
+            "aarch64_cortex-a53": {
+              "installed": 96231,
+              "path": "proxy/2.4.10/proxy-2.4.10-aarch64_cortex-a53.s2p",
+              "sha256": "a0d3cefa2bed04594fcaec27b2069af152efb3bb1a62d93ff9475a210760f1ad",
+              "size": 43653
+            },
+            "aarch64_cortex-a72": {
+              "installed": 95879,
+              "path": "proxy/2.4.10/proxy-2.4.10-aarch64_cortex-a72.s2p",
+              "sha256": "bbded646d915404b7f506fa847f5c0856cb47398f37ed999405f121d025b7423",
+              "size": 42640
+            },
+            "aarch64_cortex-a73": {
+              "installed": 95879,
+              "path": "proxy/2.4.10/proxy-2.4.10-aarch64_cortex-a73.s2p",
+              "sha256": "e2de2b5206e8ac74cea2bfa4ec933e12f5f5ad5c10b05c2770a04db6b9171bf1",
+              "size": 42641
+            },
+            "aarch64_generic": {
+              "installed": 94679,
+              "path": "proxy/2.4.10/proxy-2.4.10-aarch64_generic.s2p",
+              "sha256": "25960ba8d0f15d704a676d85efd34f0c3155ab4e5f88222a1544faf9759b54e9",
+              "size": 42989
+            },
+            "arm_cortex-a7": {
+              "installed": 94395,
+              "path": "proxy/2.4.10/proxy-2.4.10-arm_cortex-a7.s2p",
+              "sha256": "d0c48b4746f63b5ee058e378e7ab1ec3324fc7c3bb5f31f9d13b7a491d1b8775",
+              "size": 43437
+            },
+            "arm_cortex-a7_neon-vfpv4": {
+              "installed": 94787,
+              "path": "proxy/2.4.10/proxy-2.4.10-arm_cortex-a7_neon-vfpv4.s2p",
+              "sha256": "4c1cd817e7a320952412750588635778e90795f6a5ca4c7a2a041fedabee8712",
+              "size": 44167
+            },
+            "arm_cortex-a9": {
+              "installed": 94487,
+              "path": "proxy/2.4.10/proxy-2.4.10-arm_cortex-a9.s2p",
+              "sha256": "1ccfaede6ddd4e31a2bdb77536e8193ae9081f74b27da68c921236e3c522ce92",
+              "size": 43367
+            },
+            "arm_cortex-a9_neon": {
+              "installed": 94943,
+              "path": "proxy/2.4.10/proxy-2.4.10-arm_cortex-a9_neon.s2p",
+              "sha256": "e90b5e0e72bbbdd9de145f7318a3c753e928fdf1921234710d148b4786f87e6b",
+              "size": 44023
+            },
+            "arm_cortex-a9_vfpv3-d16": {
+              "installed": 94943,
+              "path": "proxy/2.4.10/proxy-2.4.10-arm_cortex-a9_vfpv3-d16.s2p",
+              "sha256": "0eb52c9af2ce8c9fc7f2ece2d85e1d0c3174d73599ec52ab9f8497ed70cc44aa",
+              "size": 44030
+            },
+            "mips_24kc": {
+              "installed": 111987,
+              "path": "proxy/2.4.10/proxy-2.4.10-mips_24kc.s2p",
+              "sha256": "4de8cc261f86bc32e15e7cea29e479a0db8aa3b8a8a21f4e2376bd18229f0ec8",
+              "size": 48241
+            },
+            "mipsel_24kc": {
+              "installed": 112051,
+              "path": "proxy/2.4.10/proxy-2.4.10-mipsel_24kc.s2p",
+              "sha256": "6f8c9977175848b1923cc7749b09ed304976e58f3f02e717e7d8227e9932a631",
+              "size": 47831
+            },
+            "x86_64": {
+              "installed": 97783,
+              "path": "proxy/2.4.10/proxy-2.4.10-x86_64.s2p",
+              "sha256": "cefd1fb1b1513b405ff00c5ae6d91a0727ee42e2f93cbd1f87903516c26086f2",
+              "size": 43237
+            }
+          },
+          "compat": {
+            "steer-api": "^1.1"
+          },
+          "provides": {
+            "commands": [
+              "proxy-nodes",
+              "proxy-probe"
+            ],
+            "kinds": [
+              "tunnel:http",
+              "tunnel:shadowsocks",
+              "tunnel:socks",
+              "tunnel:trojan",
+              "tunnel:vmess"
+            ]
+          },
+          "released": "2026-12-09T12:39:27Z",
+          "requires": {
+            "kernel": [
+              "/dev/net/tun"
+            ],
+            "plugins": {
+              "net1": "^1.9.10"
+            },
+            "system": [
+              "kmod-tun"
+            ]
+          },
+          "version": "2.4.10"
+        },
         {
           "assets": {
             "aarch64_cortex-a53": {
@@ -8979,6 +9389,111 @@
         {
           "assets": {
             "aarch64_cortex-a53": {
+              "installed": 114146,
+              "path": "vless/2.4.10/vless-2.4.10-aarch64_cortex-a53.s2p",
+              "sha256": "4d2d6dad8bd9bd1738f428d9d89557ca5dbf3f69fd44534a52877143add16994",
+              "size": 62184
+            },
+            "aarch64_cortex-a72": {
+              "installed": 113010,
+              "path": "vless/2.4.10/vless-2.4.10-aarch64_cortex-a72.s2p",
+              "sha256": "e2c8638db70cff0e944527ee32f9cdf4cad7ac62b790b31fa6fe28e6eb0c7154",
+              "size": 60205
+            },
+            "aarch64_cortex-a73": {
+              "installed": 113010,
+              "path": "vless/2.4.10/vless-2.4.10-aarch64_cortex-a73.s2p",
+              "sha256": "6946e8d53f258388a2f0759fd8c91ac6024b1d32edc45b52e73a39d320810895",
+              "size": 60207
+            },
+            "aarch64_generic": {
+              "installed": 112402,
+              "path": "vless/2.4.10/vless-2.4.10-aarch64_generic.s2p",
+              "sha256": "1cd7c9e151d913c76cc6fc95a4eebf526f08690f24fddade19ad747c3f42bc9e",
+              "size": 61076
+            },
+            "arm_cortex-a7": {
+              "installed": 114318,
+              "path": "vless/2.4.10/vless-2.4.10-arm_cortex-a7.s2p",
+              "sha256": "a96de82128e19477c2946a3c9c7d716a27e22266bf16fb7e6d0606c9dce02374",
+              "size": 60530
+            },
+            "arm_cortex-a7_neon-vfpv4": {
+              "installed": 114982,
+              "path": "vless/2.4.10/vless-2.4.10-arm_cortex-a7_neon-vfpv4.s2p",
+              "sha256": "7c657e39475ba2b3b200c49c1c63908ca0d3e4e30c7e4ad95bfddd31783047bd",
+              "size": 61379
+            },
+            "arm_cortex-a9": {
+              "installed": 114958,
+              "path": "vless/2.4.10/vless-2.4.10-arm_cortex-a9.s2p",
+              "sha256": "cd510e4a125033680cbe8bf830fe73add5f7deadb8bf7d851b315cd52b25aba8",
+              "size": 60606
+            },
+            "arm_cortex-a9_neon": {
+              "installed": 115558,
+              "path": "vless/2.4.10/vless-2.4.10-arm_cortex-a9_neon.s2p",
+              "sha256": "c8833ffd2c7c8cd0eb214ce2ae57ef073029267ce194fd45a65b884f4b519c74",
+              "size": 61320
+            },
+            "arm_cortex-a9_vfpv3-d16": {
+              "installed": 115558,
+              "path": "vless/2.4.10/vless-2.4.10-arm_cortex-a9_vfpv3-d16.s2p",
+              "sha256": "2e445d473935a7b166b7fcb73b8477cae53f51452cbc8f0b753aee197f875eb1",
+              "size": 61318
+            },
+            "mips_24kc": {
+              "installed": 140542,
+              "path": "vless/2.4.10/vless-2.4.10-mips_24kc.s2p",
+              "sha256": "6c00bc674a3f418418af6a4c6f590d6c62a9f3e0cedcd3eb2bb2997d01dd4e9e",
+              "size": 65893
+            },
+            "mipsel_24kc": {
+              "installed": 140542,
+              "path": "vless/2.4.10/vless-2.4.10-mipsel_24kc.s2p",
+              "sha256": "46748f5dacbd08befaf882d73dff0ec9aa8805b2179c39d6ed78277864b06bd8",
+              "size": 65441
+            },
+            "x86_64": {
+              "installed": 114170,
+              "path": "vless/2.4.10/vless-2.4.10-x86_64.s2p",
+              "sha256": "c9b279f4571cf45123f3818e920deef8dcddcafd2eb13512804ca6f32550a283",
+              "size": 59433
+            }
+          },
+          "compat": {
+            "steer-api": "^1.1"
+          },
+          "provides": {
+            "commands": [
+              "sub-check",
+              "sub-fetch",
+              "sub-quota",
+              "tls-probe",
+              "vless-nodes",
+              "vless-probe"
+            ],
+            "kinds": [
+              "tunnel:vless"
+            ]
+          },
+          "released": "2026-12-09T12:39:27Z",
+          "requires": {
+            "kernel": [
+              "/dev/net/tun"
+            ],
+            "plugins": {
+              "net1": "^1.9.10"
+            },
+            "system": [
+              "kmod-tun"
+            ]
+          },
+          "version": "2.4.10"
+        },
+        {
+          "assets": {
+            "aarch64_cortex-a53": {
               "installed": 114128,
               "path": "vless/2.4.9/vless-2.4.9-aarch64_cortex-a53.s2p",
               "sha256": "5b26ab42852ff5c48b2b6f4f1cdc6f0c150525856de108c1f3305c25f164e050",
@@ -11272,6 +11787,110 @@
         {
           "assets": {
             "aarch64_cortex-a53": {
+              "installed": 226142,
+              "path": "warpbox/2.4.10/warpbox-2.4.10-aarch64_cortex-a53.s2p",
+              "sha256": "2306edb1930f8e4ef7dd5f819d470b998754c27f753a761e75cc6827ab02649c",
+              "size": 128378
+            },
+            "aarch64_cortex-a72": {
+              "installed": 225358,
+              "path": "warpbox/2.4.10/warpbox-2.4.10-aarch64_cortex-a72.s2p",
+              "sha256": "d23af436a96587411cdfc9290665733f66fcd718923e4174c363d3c70169269f",
+              "size": 125491
+            },
+            "aarch64_cortex-a73": {
+              "installed": 225358,
+              "path": "warpbox/2.4.10/warpbox-2.4.10-aarch64_cortex-a73.s2p",
+              "sha256": "112337c1015ca13141fd313a88e8d17e446476ab0247703742900090019224d0",
+              "size": 125496
+            },
+            "aarch64_generic": {
+              "installed": 224686,
+              "path": "warpbox/2.4.10/warpbox-2.4.10-aarch64_generic.s2p",
+              "sha256": "cacebf04ef5b5292d2379a1d93d2de5e79ac984c02055913fe7afb6f6e2b70f7",
+              "size": 127210
+            },
+            "arm_cortex-a7": {
+              "installed": 245006,
+              "path": "warpbox/2.4.10/warpbox-2.4.10-arm_cortex-a7.s2p",
+              "sha256": "2e3517db23e81a8387807b5c89fffa552d40ebf3fe22532181b8eae33e9c212f",
+              "size": 133432
+            },
+            "arm_cortex-a7_neon-vfpv4": {
+              "installed": 245894,
+              "path": "warpbox/2.4.10/warpbox-2.4.10-arm_cortex-a7_neon-vfpv4.s2p",
+              "sha256": "436a20bb81c06611bb92693be6abde01347a0ba49d8b575718fe680b2aeee0d3",
+              "size": 135148
+            },
+            "arm_cortex-a9": {
+              "installed": 245978,
+              "path": "warpbox/2.4.10/warpbox-2.4.10-arm_cortex-a9.s2p",
+              "sha256": "9ce04155cbc816408a77ae8056587917c00a5f28bc9b8f902039ce5e49bc3ce9",
+              "size": 133598
+            },
+            "arm_cortex-a9_neon": {
+              "installed": 247042,
+              "path": "warpbox/2.4.10/warpbox-2.4.10-arm_cortex-a9_neon.s2p",
+              "sha256": "89e3536a7cc00c715e7f4dcfee4fc6aa5256c9d9f58e2572c26a1b326709da5a",
+              "size": 135104
+            },
+            "arm_cortex-a9_vfpv3-d16": {
+              "installed": 247042,
+              "path": "warpbox/2.4.10/warpbox-2.4.10-arm_cortex-a9_vfpv3-d16.s2p",
+              "sha256": "b3467d83c7d74181e8096163b9f0ef9990a6efe09c3f8f2ec02249607a00b285",
+              "size": 135102
+            },
+            "mips_24kc": {
+              "installed": 304774,
+              "path": "warpbox/2.4.10/warpbox-2.4.10-mips_24kc.s2p",
+              "sha256": "0391306e0c9a2f4137e111ef5ad6b2bd8bb41c0fb0c86a9f2e659960361e004f",
+              "size": 147548
+            },
+            "mipsel_24kc": {
+              "installed": 300790,
+              "path": "warpbox/2.4.10/warpbox-2.4.10-mipsel_24kc.s2p",
+              "sha256": "91e6c2628c300e34127656d010dca4db50d1787febc28ee50867e28beb477b16",
+              "size": 146618
+            },
+            "x86_64": {
+              "installed": 236262,
+              "path": "warpbox/2.4.10/warpbox-2.4.10-x86_64.s2p",
+              "sha256": "615f41d2bacc7fa7104f11521ac1633838c66d4ccf32a254fea7b72f2cc6155b",
+              "size": 127323
+            }
+          },
+          "compat": {
+            "splify2-api": "^1.0",
+            "steer-api": "^1.6"
+          },
+          "provides": {
+            "commands": [
+              "warp-action",
+              "warp-caps",
+              "warp-job",
+              "warp-reg",
+              "warp-scan",
+              "warp-status"
+            ],
+            "kinds": [
+              "warp"
+            ]
+          },
+          "released": "2026-12-09T12:39:27Z",
+          "requires": {
+            "plugins": {
+              "awg": "^2.1",
+              "net1": "^1.9.10"
+            },
+            "system": [
+              "kmod-tun"
+            ]
+          },
+          "version": "2.4.10"
+        },
+        {
+          "assets": {
+            "aarch64_cortex-a53": {
               "installed": 225676,
               "path": "warpbox/2.4.9/warpbox-2.4.9-aarch64_cortex-a53.s2p",
               "sha256": "bc2d0b2e0443a2d3b42bf4f7aa3a4cb37eed488c5a66c08578c9f1ba36d42f78",
@@ -13480,6 +14099,109 @@
       ],
       "type": "plugin",
       "versions": [
+        {
+          "assets": {
+            "aarch64_cortex-a53": {
+              "installed": 111170,
+              "path": "xsteer/2.4.10/xsteer-2.4.10-aarch64_cortex-a53.s2p",
+              "sha256": "02a940cb34fb5997921098cfd9ea9f00e050a28546fa81637d5f69530198c80a",
+              "size": 59976
+            },
+            "aarch64_cortex-a72": {
+              "installed": 108402,
+              "path": "xsteer/2.4.10/xsteer-2.4.10-aarch64_cortex-a72.s2p",
+              "sha256": "7752ffa0a2de3a13dd8a4f13c1637f2b0bd6e2fe6ec5e7c2595ebf822593901c",
+              "size": 57506
+            },
+            "aarch64_cortex-a73": {
+              "installed": 108402,
+              "path": "xsteer/2.4.10/xsteer-2.4.10-aarch64_cortex-a73.s2p",
+              "sha256": "0de1d1e81bc89062eaa2e92de6af96503344ce3a40c900318d59e4a8578d9a70",
+              "size": 57505
+            },
+            "aarch64_generic": {
+              "installed": 107378,
+              "path": "xsteer/2.4.10/xsteer-2.4.10-aarch64_generic.s2p",
+              "sha256": "ae1d8591f0c3c82359190956970f590e16e1b876fba4c6b33c93b961e989a096",
+              "size": 57894
+            },
+            "arm_cortex-a7": {
+              "installed": 111838,
+              "path": "xsteer/2.4.10/xsteer-2.4.10-arm_cortex-a7.s2p",
+              "sha256": "366573a3eb88a501525ff6c4733674ccbfcb535b143739fef2ae8001e7457213",
+              "size": 59345
+            },
+            "arm_cortex-a7_neon-vfpv4": {
+              "installed": 112454,
+              "path": "xsteer/2.4.10/xsteer-2.4.10-arm_cortex-a7_neon-vfpv4.s2p",
+              "sha256": "9af4110ee4f110d26351d405c9744322adc2fbaed5b5195540c39bd445ef5bb0",
+              "size": 60530
+            },
+            "arm_cortex-a9": {
+              "installed": 112298,
+              "path": "xsteer/2.4.10/xsteer-2.4.10-arm_cortex-a9.s2p",
+              "sha256": "976392dfcfe18c26a88277eb1f14a9985e73a699492bffda004af416ba525db6",
+              "size": 59455
+            },
+            "arm_cortex-a9_neon": {
+              "installed": 112946,
+              "path": "xsteer/2.4.10/xsteer-2.4.10-arm_cortex-a9_neon.s2p",
+              "sha256": "53c25f978259a64c80d9871638710ddd67937c9b241922958f317a233bfd5305",
+              "size": 60347
+            },
+            "arm_cortex-a9_vfpv3-d16": {
+              "installed": 112946,
+              "path": "xsteer/2.4.10/xsteer-2.4.10-arm_cortex-a9_vfpv3-d16.s2p",
+              "sha256": "2b00240b6ba05bb24caf73b838986e7bd1ce880861999e530d1e15887affc437",
+              "size": 60346
+            },
+            "mips_24kc": {
+              "installed": 133422,
+              "path": "xsteer/2.4.10/xsteer-2.4.10-mips_24kc.s2p",
+              "sha256": "73e759105ac9d6d87281a755cce9ec8351259c53a642ab820f915ec90924f0b7",
+              "size": 63852
+            },
+            "mipsel_24kc": {
+              "installed": 133390,
+              "path": "xsteer/2.4.10/xsteer-2.4.10-mipsel_24kc.s2p",
+              "sha256": "184d0c6c33e3dffe234614278fa002475f3efe5d3e544c7d3a60fba37cef4c89",
+              "size": 63502
+            },
+            "x86_64": {
+              "installed": 110482,
+              "path": "xsteer/2.4.10/xsteer-2.4.10-x86_64.s2p",
+              "sha256": "93b53f36b7c33c88310a9d96978ee90bd413b9a9d2e538d24b81a995a948b961",
+              "size": 55952
+            }
+          },
+          "compat": {
+            "steer-api": "^1.1"
+          },
+          "provides": {
+            "commands": [
+              "xsteer-check",
+              "xsteer-key",
+              "xsteer-link",
+              "xsteer-peers"
+            ],
+            "kinds": [
+              "xsteer"
+            ]
+          },
+          "released": "2026-12-09T12:39:27Z",
+          "requires": {
+            "kernel": [
+              "/dev/net/tun"
+            ],
+            "plugins": {
+              "net1": "^1.9.10"
+            },
+            "system": [
+              "kmod-tun"
+            ]
+          },
+          "version": "2.4.10"
+        },
         {
           "assets": {
             "aarch64_cortex-a53": {
